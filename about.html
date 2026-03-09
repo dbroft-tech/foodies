@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Foodies Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">FOODIES</a>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-empty">
+                <span style="font-size: 3rem;">🍽️</span>
+                <p>Your cart is empty</p>
+                <p style="font-size: 0.85rem; margin-top: 0.5rem;">Add some delicious dishes!</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="about-hero" style="padding-top: 100px;">
+        <div class="section-header fade-in">
+            <h2>Our <span>Story</span></h2>
+            <p>Passion for food, dedication to excellence</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section about-content" style="padding-top: 0;">
+        <div class="about-image slide-in-left">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&h=500&fit=crop" alt="Chef Cooking">
+        </div>
+        <div class="slide-in-right">
+            <h2 style="margin-bottom: 1rem;">A Legacy of <span>Flavor</span></h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                Founded in 2010, Foodies began as a small family-owned bistro with a simple mission: 
+                to serve exceptional food that brings people together. What started as a humble 
+                20-seat restaurant has grown into one of the city's most beloved dining destinations.
+            </p>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                Our commitment to quality ingredients, innovative recipes, and warm hospitality 
+                has earned us numerous accolades, including a Michelin star and the city's 
+                "Best Restaurant" award for three consecutive years.
+            </p>
+            <a href="menu.html" class="btn btn-primary">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section" style="background: linear-gradient(to right, rgba(230,126,34,0.1), transparent);">
+        <div class="section-header fade-in">
+            <h2>By the <span>Numbers</span></h2>
+            <p>Our journey in numbers</p>
+        </div>
+        
+        <div class="stats-grid fade-in">
+            <div class="stat-card">
+                <h3>14+</h3>
+                <p>Years of Excellence</p>
+            </div>
+            <div class="stat-card">
+                <h3>50K+</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-card">
+                <h3>120+</h3>
+                <p>Menu Items</p>
+            </div>
+            <div class="stat-card">
+                <h3>25</h3>
+                <p>Expert Chefs</p>
+            </div>
+            <div class="stat-card">
+                <h3>4.9</h3>
+                <p>Average Rating</p>
+            </div>
+            <div class="stat-card">
+                <h3>15</h3>
+                <p>Awards Won</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="section">
+        <div class="section-header fade-in">
+            <h2>Our <span>Values</span></h2>
+            <p>What drives us every day</p>
+        </div>
+        
+        <div class="contact-info fade-in">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div>
+                    <h4>Fresh Ingredients</h4>
+                    <p>We source locally and seasonally, partnering with regional farmers and suppliers to bring you the freshest ingredients possible.</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div>
+                    <h4>Made with Love</h4>
+                    <p>Every dish is crafted with passion and attention to detail. Our chefs pour their hearts into every plate that leaves our kitchen.</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div>
+                    <h4>Community First</h4>
+                    <p>We believe in giving back. A portion of every bill goes to local food banks and community initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="section" style="background: linear-gradient(to bottom, transparent, rgba(230,126,34,0.05));">
+        <div class="section-header fade-in">
+            <h2>Meet Our <span>Team</span></h2>
+            <p>The talented people behind your dining experience</p>
+        </div>
+        
+        <div class="team-grid">
+            <div class="team-card fade-in">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=300&h=350&fit=crop" alt="Chef Marco">
+                <h4>Marco Rossi</h4>
+                <p>Executive Chef</p>
+                <div class="social-links" style="justify-content: center; margin-top: 0.5rem;">
+                    <a href="#" style="width: 35px; height: 35px;"><i class="fab fa-instagram" style="font-size: 0.9rem;"></i></a>
+                </div>
+            </div>
+            
+            <div class="team-card fade-in">
+                <img src="https://images.unsplash.com/photo-1583394293214-28ez8ac94e31?w=300&h=350&fit=crop" alt="Chef Sarah">
+                <h4>Sarah Chen</h4>
+                <p>Pastry Chef</p>
+                <div class="social-links" style="justify-content: center; margin-top: 0.5rem;">
+                    <a href="#" style="width: 35px; height: 35px;"><i class="fab fa-instagram" style="font-size: 0.9rem;"></i></a>
+                </div>
+            </div>
+            
+            <div class="team-card fade-in">
+                <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?w=300&h=350&fit=crop" alt="Manager">
+                <h4>James Wilson</h4>
+                <p>Restaurant Manager</p>
+                <div class="social-links" style="justify-content: center; margin-top: 0.5rem;">
+                    <a href="#" style="width: 35px; height: 35px;"><i class="fab fa-instagram" style="font-size: 0.9rem;"></i></a>
+                </div>
+            </div>
+            
+            <div class="team-card fade-in">
+                <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?w=300&h=350&fit=crop" alt="Sommelier">
+                <h4>Elena Rodriguez</h4>
+                <p>Head Sommelier</p>
+                <div class="social-links" style="justify-content: center; margin-top: 0.5rem;">
+                    <a href="#" style="width: 35px; height: 35px;"><i class="fab fa-instagram" style="font-size: 0.9rem;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="section-header fade-in">
+            <h2>What Our <span>Guests</span> Say</h2>
+            <p>Reviews from our valued customers</p>
+        </div>
+        
+        <div class="deals-grid">
+            <div class="deal-card fade-in" style="height: auto; padding: 2rem; background: var(--bg-card);">
+                <div style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;">★★★★★</div>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">"The best dining experience I've had in years! The ribeye was cooked to perfection and the service was impeccable."</p>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="Customer" style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div>
+                        <h5 style="margin: 0;">Michael Brown</h5>
+                        <p style="margin: 0; color: var(--text-secondary); font-size: 0.85rem;">Food Critic</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="deal-card fade-in" style="height: auto; padding: 2rem; background: var(--bg-card);">
+                <div style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;">★★★★★</div>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">"Celebrated our anniversary here and it was magical. The private dining experience was absolutely wonderful!"</p>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop" alt="Customer" style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div>
+                        <h5 style="margin: 0;">Emily Davis</h5>
+                        <p style="margin: 0; color: var(--text-secondary); font-size: 0.85rem;">Regular Customer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="deal-card fade-in" style="height: auto; padding: 2rem; background: var(--bg-card);">
+                <div style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;">★★★★★</div>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">"The attention to detail in every dish is remarkable. You can taste the passion in every bite. Simply outstanding!"</p>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop" alt="Customer" style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div>
+                        <h5 style="margin: 0;">David Kim</h5>
+                        <p style="margin: 0; color: var(--text-secondary); font-size: 0.85rem;">Chef</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FOODIES</h4>
+                <p>Experience the finest culinary delights crafted with passion and the freshest ingredients.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="booking.html">Reservations</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem; color: var(--accent);"></i> 123 Food Street, City</li>
+                    <li><i class="fas fa-phone" style="margin-right: 0.5rem; color: var(--accent);"></i> +1 234 567 890</li>
+                    <li><i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--accent);"></i> hello@foodies.com</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers</p>
+                <form class="newsletter-form" style="margin-top: 1rem;">
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="email" placeholder="Your email" style="flex: 1; padding: 0.7rem; background: var(--bg-dark); border: 1px solid var(--border); border-radius: 8px; color: white;">
+                        <button type="submit" class="btn btn-primary btn-sm">Join</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Foodies Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

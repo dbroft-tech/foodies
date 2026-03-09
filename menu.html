@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Foodies Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">FOODIES</a>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-empty">
+                <span style="font-size: 3rem;">🍽️</span>
+                <p>Your cart is empty</p>
+                <p style="font-size: 0.85rem; margin-top: 0.5rem;">Add some delicious dishes!</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="about-hero" style="padding-top: 100px;">
+        <div class="section-header fade-in">
+            <h2>Our <span>Menu</span></h2>
+            <p>Discover our culinary masterpieces crafted with passion</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="section" style="padding-top: 0;">
+        <div class="menu-categories fade-in">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="appetizer">Appetizers</button>
+            <button class="category-btn" data-category="main">Main Course</button>
+            <button class="category-btn" data-category="burger">Burgers</button>
+            <button class="category-btn" data-category="pasta">Pasta</button>
+            <button class="category-btn" data-category="dessert">Desserts</button>
+            <button class="category-btn" data-category="drink">Drinks</button>
+        </div>
+
+        <!-- Menu Items Grid -->
+        <div class="dishes-grid">
+            <!-- Appetizers -->
+            <div class="dish-card fade-in" data-category="appetizer">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&h=300&fit=crop" alt="Bruschetta">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Tomato Bruschetta</h3>
+                        <span class="dish-price">$8</span>
+                    </div>
+                    <p class="dish-desc">Grilled bread with fresh tomatoes, basil, and olive oil</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.7 (89)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="7">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="appetizer">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1607098665874-fd193397547b?w=400&h=300&fit=crop" alt="Spring Rolls">
+                    <span class="dish-badge veg">Vegetarian</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Crispy Spring Rolls</h3>
+                        <span class="dish-price">$7</span>
+                    </div>
+                    <p class="dish-desc">Vegetable rolls with sweet chili sauce</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-text">4.5 (67)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="8">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="appetizer">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1550507992-eb63a84fb3c0?w=400&h=300&fit=crop" alt="Calamari">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Crispy Calamari</h3>
+                        <span class="dish-price">$12</span>
+                    </div>
+                    <p class="dish-desc">Fried squid rings with garlic aioli</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (124)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="9">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="dish-card fade-in" data-category="main">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Spicy Beef Curry">
+                    <span class="dish-badge">Chef's Pick</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Spicy Beef Curry</h3>
+                        <span class="dish-price">$16</span>
+                    </div>
+                    <p class="dish-desc">Tender beef slow-cooked in aromatic spices</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9 (128)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="1">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="main">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=300&fit=crop" alt="Grilled Salmon">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Grilled Salmon</h3>
+                        <span class="dish-price">$22</span>
+                    </div>
+                    <p class="dish-desc">Atlantic salmon with lemon butter sauce</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9 (167)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="5">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="main">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=400&h=300&fit=crop" alt="Steak">
+                    <span class="dish-badge">Popular</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Ribeye Steak</h3>
+                        <span class="dish-price">$28</span>
+                    </div>
+                    <p class="dish-desc">Prime cut with herb butter and roasted vegetables</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9 (234)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="10">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="main">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&h=300&fit=crop" alt="Chicken Tikka">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Chicken Tikka Masala</h3>
+                        <span class="dish-price">$18</span>
+                    </div>
+                    <p class="dish-desc">Creamy tomato curry with grilled chicken</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (189)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="11">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Burgers -->
+            <div class="dish-card fade-in" data-category="burger">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Burger">
+                    <span class="dish-badge">Best Seller</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Saucy Beef Burger Jumbo</h3>
+                        <span class="dish-price">$14</span>
+                    </div>
+                    <p class="dish-desc">Double patty with our secret special sauce</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (256)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="2">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="burger">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop" alt="Chicken Burger">
+                    <span class="dish-badge">New</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Crispy Chicken Burger</h3>
+                        <span class="dish-price">$12</span>
+                    </div>
+                    <p class="dish-desc">Fried chicken breast with coleslaw</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-text">4.6 (145)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="12">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pasta -->
+            <div class="dish-card fade-in" data-category="pasta">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1626844131082-256783844137?w=400&h=300&fit=crop" alt="Pasta">
+                    <span class="dish-badge">Gourmet</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Truffle Alfredo Pasta</h3>
+                        <span class="dish-price">$18</span>
+                    </div>
+                    <p class="dish-desc">Fresh pasta with black truffle shavings</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">5.0 (42)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="4">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="pasta">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=300&fit=crop" alt="Seafood Pasta">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Seafood Linguine</h3>
+                        <span class="dish-price">$24</span>
+                    </div>
+                    <p class="dish-desc">Shrimp, mussels, and calamari in white wine sauce</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (98)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="13">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="dish-card fade-in" data-category="dessert">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=300&fit=crop" alt="Chocolate Cake">
+                    <span class="dish-badge">Sweet</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Dark Chocolate Cake</h3>
+                        <span class="dish-price">$10</span>
+                    </div>
+                    <p class="dish-desc">Decadent cake with rich ganache frosting</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (203)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="6">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="dessert">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=300&fit=crop" alt="Cheesecake">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>New York Cheesecake</h3>
+                        <span class="dish-price">$9</span>
+                    </div>
+                    <p class="dish-desc">Classic cheesecake with berry compote</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.7 (156)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="14">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="dessert">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b93a5b?w=400&h=300&fit=crop" alt="Tiramisu">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Classic Tiramisu</h3>
+                        <span class="dish-price">$11</span>
+                    </div>
+                    <p class="dish-desc">Italian coffee-flavored dessert</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9 (178)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="15">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="dish-card fade-in" data-category="drink">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop" alt="Smoothie">
+                    <span class="dish-badge veg">Healthy</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Berry Blast Smoothie</h3>
+                        <span class="dish-price">$6</span>
+                    </div>
+                    <p class="dish-desc">Mixed berries with yogurt and honey</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.8 (87)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="16">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="drink">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Mojito">
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Classic Mojito</h3>
+                        <span class="dish-price">$8</span>
+                    </div>
+                    <p class="dish-desc">Fresh mint, lime, and soda</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-text">4.6 (112)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="17">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dish-card fade-in" data-category="drink">
+                <div class="dish-image">
+                    <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=400&h=300&fit=crop" alt="Coffee">
+                    <span class="dish-badge">Hot</span>
+                </div>
+                <div class="dish-info">
+                    <div class="dish-header">
+                        <h3>Caramel Latte</h3>
+                        <span class="dish-price">$5</span>
+                    </div>
+                    <p class="dish-desc">Espresso with steamed milk and caramel</p>
+                    <div class="dish-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.9 (234)</span>
+                    </div>
+                    <div class="dish-actions">
+                        <button class="btn btn-primary btn-sm add-to-cart" data-id="18">Add to Cart</button>
+                        <button class="btn btn-outline btn-icon"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FOODIES</h4>
+                <p>Experience the finest culinary delights crafted with passion and the freshest ingredients.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="booking.html">Reservations</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem; color: var(--accent);"></i> 123 Food Street, City</li>
+                    <li><i class="fas fa-phone" style="margin-right: 0.5rem; color: var(--accent);"></i> +1 234 567 890</li>
+                    <li><i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--accent);"></i> hello@foodies.com</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers</p>
+                <form class="newsletter-form" style="margin-top: 1rem;">
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="email" placeholder="Your email" style="flex: 1; padding: 0.7rem; background: var(--bg-dark); border: 1px solid var(--border); border-radius: 8px; color: white;">
+                        <button type="submit" class="btn btn-primary btn-sm">Join</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Foodies Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

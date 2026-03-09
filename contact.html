@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Foodies Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">FOODIES</a>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-empty">
+                <span style="font-size: 3rem;">🍽️</span>
+                <p>Your cart is empty</p>
+                <p style="font-size: 0.85rem; margin-top: 0.5rem;">Add some delicious dishes!</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="about-hero" style="padding-top: 100px;">
+        <div class="section-header fade-in">
+            <h2>Get in <span>Touch</span></h2>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-grid" style="padding-top: 0;">
+        <div class="contact-info slide-in-left">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                    <h4>Visit Us</h4>
+                    <p>123 Food Street<br>Culinary District<br>New York, NY 10001</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                    <h4>Call Us</h4>
+                    <p>+1 (234) 567-890<br>+1 (234) 567-891</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                    <h4>Email Us</h4>
+                    <p>hello@foodies.com<br>reservations@foodies.com</p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                    <h4>Opening Hours</h4>
+                    <p>Mon-Sun: 11:00 AM - 10:00 PM<br>Happy Hour: 4:00 PM - 7:00 PM</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <h4 style="margin-bottom: 1rem;">Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="booking-form slide-in-right contact-form">
+            <h3 style="margin-bottom: 1.5rem; color: var(--accent);">Send us a Message</h3>
+            
+            <form id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="John" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Doe" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="+1 234 567 890">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Subject</label>
+                    <select required>
+                        <option value="">Select a subject</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="reservation">Reservation Question</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="catering">Catering Request</option>
+                        <option value="careers">Careers</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="How can we help you?" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    <i class="fas fa-paper-plane" style="margin-right: 0.5rem;"></i>
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header fade-in">
+            <h2>Find <span>Us</span></h2>
+            <p>We're located in the heart of the city</p>
+        </div>
+        
+        <div class="fade-in" style="border-radius: 20px; overflow: hidden; height: 400px;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2!2d-74.006!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjEiTiA3NMKwMDAnMjEuNiJX!5e0!3m2!1sen!2sus!4v1" 
+                width="100%" 
+                height="100%" 
+                style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: linear-gradient(to right, rgba(230,126,34,0.05), transparent);">
+        <div class="section-header fade-in">
+            <h2>Frequently Asked <span>Questions</span></h2>
+            <p>Quick answers to common questions</p>
+        </div>
+        
+        <div class="contact-info fade-in">
+            <div class="contact-card" style="cursor: pointer;" onclick="toggleFaq(this)">
+                <div style="flex: 1;">
+                    <h4 style="display: flex; justify-content: space-between; align-items: center;">
+                        Do you accept walk-ins?
+                        <i class="fas fa-chevron-down"></i>
+                    </h4>
+                    <p class="faq-answer" style="display: none; margin-top: 0.5rem;">
+                        Yes, we welcome walk-ins! However, we recommend making a reservation, especially for dinner and weekends, to ensure we can accommodate you.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="contact-card" style="cursor: pointer;" onclick="toggleFaq(this)">
+                <div style="flex: 1;">
+                    <h4 style="display: flex; justify-content: space-between; align-items: center;">
+                        Do you have vegetarian/vegan options?
+                        <i class="fas fa-chevron-down"></i>
+                    </h4>
+                    <p class="faq-answer" style="display: none; margin-top: 0.5rem;">
+                        Absolutely! We have a wide selection of vegetarian and vegan dishes. Our menu is clearly marked, and our chefs can accommodate most dietary restrictions.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="contact-card" style="cursor: pointer;" onclick="toggleFaq(this)">
+                <div style="flex: 1;">
+                    <h4 style="display: flex; justify-content: space-between; align-items: center;">
+                        Is there parking available?
+                        <i class="fas fa-chevron-down"></i>
+                    </h4>
+                    <p class="faq-answer" style="display: none; margin-top: 0.5rem;">
+                        Yes! We offer complimentary valet parking for our guests. There's also a public parking garage located one block away.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="contact-card" style="cursor: pointer;" onclick="toggleFaq(this)">
+                <div style="flex: 1;">
+                    <h4 style="display: flex; justify-content: space-between; align-items: center;">
+                        Can I book for large groups?
+                        <i class="fas fa-chevron-down"></i>
+                    </h4>
+                    <p class="faq-answer" style="display: none; margin-top: 0.5rem;">
+                        Yes, we can accommodate groups of up to 30 guests. For parties larger than 8 people, please contact us directly at reservations@foodies.com or call us.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="contact-card" style="cursor: pointer;" onclick="toggleFaq(this)">
+                <div style="flex: 1;">
+                    <h4 style="display: flex; justify-content: space-between; align-items: center;">
+                        Do you offer gift cards?
+                        <i class="fas fa-chevron-down"></i>
+                    </h4>
+                    <p class="faq-answer" style="display: none; margin-top: 0.5rem;">
+                        Yes! Gift cards are available for purchase at the restaurant or through our website. They make perfect gifts for any occasion.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FOODIES</h4>
+                <p>Experience the finest culinary delights crafted with passion and the freshest ingredients.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="booking.html">Reservations</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem; color: var(--accent);"></i> 123 Food Street, City</li>
+                    <li><i class="fas fa-phone" style="margin-right: 0.5rem; color: var(--accent);"></i> +1 234 567 890</li>
+                    <li><i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--accent);"></i> hello@foodies.com</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers</p>
+                <form class="newsletter-form" style="margin-top: 1rem;">
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="email" placeholder="Your email" style="flex: 1; padding: 0.7rem; background: var(--bg-dark); border: 1px solid var(--border); border-radius: 8px; color: white;">
+                        <button type="submit" class="btn btn-primary btn-sm">Join</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Foodies Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FAQ Toggle Function
+        function toggleFaq(card) {
+            const answer = card.querySelector('.faq-answer');
+            const icon = card.querySelector('.fa-chevron-down');
+            
+            if (answer.style.display === 'none') {
+                answer.style.display = 'block';
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.style.display = 'none';
+                icon.style.transform = 'rotate(0deg)';
+            }
+            
+            icon.style.transition = 'transform 0.3s ease';
+        }
+    </script>
+</body>
+</html>
